@@ -1,6 +1,6 @@
 {
   "name": "mcp-server-severa",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "Policy-aware MCP server for the Visma Severa REST API.",
   "type": "module",
   "main": "./dist/transports/stdio.js",
