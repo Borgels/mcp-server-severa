@@ -70,7 +70,10 @@ npm run build
 Claude Code:
 
 ```bash
-claude mcp add severa   --env SEVERA_CLIENT_ID=<client id> --env SEVERA_CLIENT_SECRET=<client secret>   --env SEVERA_SCOPE="customers:read projects:read invoices:read hours:read settings:read"   -- node /path/to/mcp-server-severa/dist/transports/stdio.js
+claude mcp add severa \
+  --env SEVERA_CLIENT_ID=<client id> --env SEVERA_CLIENT_SECRET=<client secret> \
+  --env SEVERA_SCOPE="customers:read projects:read invoices:read hours:read settings:read" \
+  -- node /path/to/mcp-server-severa/dist/transports/stdio.js
 ```
 
 For Claude Desktop, Cursor and other clients, the optional settings, writes and the HTTP transport, see [docs/configuration.md](docs/configuration.md).
