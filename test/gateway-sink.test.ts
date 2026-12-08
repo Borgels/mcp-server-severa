@@ -1,4 +1,4 @@
-// The sink check (README, "Embedding"): nothing that leaves a gateway holds a piece of 6 characters of the client id,
+// The sink check (docs/embedding.md): nothing that leaves a gateway holds a piece of 6 characters of the client id,
 // the client secret or an access token Severa issued to the instance. Every output is checked in its final form; known
 // counterexamples and credentials spliced from real outputs.
 import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
